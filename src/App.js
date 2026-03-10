@@ -16,7 +16,7 @@ function App() {
 
         </header>
         <NavBar/>
-        {/* create routest */}
+        {/* create routes */}
         <Routes>
           {/* map your single routes */}
           <Route path='/signup' element={<SignUp/>} />
